@@ -21,13 +21,18 @@ export const Route = createFileRoute("/")({
 function Portfolio() {
   return (
     <>
-      <div className="bar"><nav className="wrap">
-        <a className="brand" href="#top"><img src="/logo.png" alt="" width={48} height={48} />Larence Arroz</a>
-        <a href="#work">Work</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
-      </nav></div>
+      <div className="bar">
+        <nav className="wrap">
+          <a className="brand" href="#top">
+            <img src="/logo.png" alt="" width={48} height={48} />
+            Larence Arroz
+          </a>
+          <a href="#work">Work</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
 
       <header className="wrap">
         <h1>WordPress sites and online stores, built and kept running.</h1>
@@ -201,100 +206,161 @@ function Portfolio() {
 
         <section id="reviews">
           <h2>What clients say</h2>
-          <div className="grid">
-            <blockquote>
-              <p>
-                “I've had the pleasure of working with Larence on several
-                website projects over the past year and wouldn't hesitate to
-                recommend him. Larence is a highly capable web developer who
-                consistently delivers excellent work. His communication is
-                outstanding, keeping you updated throughout every project and
-                proactively identifying potential issues with practical
-                solutions before they become problems. He's professional,
-                reliable and always delivers what he says he will. More
-                importantly, he takes the time to understand the objectives
-                behind the brief rather than simply building what's been asked.
-                Larence is an absolute pleasure to work with and I'd happily
-                recommend him to anyone looking for a talented, dependable web
-                developer. I'd also work with him again without hesitation.”
-              </p>
-              <cite>Jess, Evolve Studio</cite>
-            </blockquote>
-            <blockquote>
-              <p>
-                “I highly recommend Larence as an expert web developer. He's
-                worked with me on multiple projects for my web agency and
-                continues to deliver quality results. He's reliable,
-                communicates well, and consistently meets deadlines. Larence is
-                skilled in HTML, CSS, JavaScript, responsive design, and version
-                control with Git. I trust him completely with client work and
-                look forward to working with him long-term.”
-              </p>
-              <cite>Charles, web agency client</cite>
-            </blockquote>
+          <div className="grid reviews">
+            <figure className="review">
+              <blockquote>
+                “He's professional, reliable and always delivers what he says he
+                will.”
+              </blockquote>
+              <figcaption>
+                <span aria-hidden="true">J</span>
+                <div>
+                  <b>Jess</b>Evolve Studio
+                </div>
+              </figcaption>
+              <details>
+                <summary>Read the full review</summary>
+                <p>
+                  “I've had the pleasure of working with Larence on several
+                  website projects over the past year and wouldn't hesitate to
+                  recommend him. Larence is a highly capable web developer who
+                  consistently delivers excellent work. His communication is
+                  outstanding, keeping you updated throughout every project and
+                  proactively identifying potential issues with practical
+                  solutions before they become problems. He's professional,
+                  reliable and always delivers what he says he will. More
+                  importantly, he takes the time to understand the objectives
+                  behind the brief rather than simply building what's been
+                  asked. Larence is an absolute pleasure to work with and I'd
+                  happily recommend him to anyone looking for a talented,
+                  dependable web developer. I'd also work with him again without
+                  hesitation.”
+                </p>
+              </details>
+            </figure>
+            <figure className="review">
+              <blockquote>
+                “I trust him completely with client work and look forward to
+                working with him long-term.”
+              </blockquote>
+              <figcaption>
+                <span aria-hidden="true">C</span>
+                <div>
+                  <b>Charles</b>Web agency client
+                </div>
+              </figcaption>
+              <details>
+                <summary>Read the full review</summary>
+                <p>
+                  “I highly recommend Larence as an expert web developer. He's
+                  worked with me on multiple projects for my web agency and
+                  continues to deliver quality results. He's reliable,
+                  communicates well, and consistently meets deadlines. Larence
+                  is skilled in HTML, CSS, JavaScript, responsive design, and
+                  version control with Git. I trust him completely with client
+                  work and look forward to working with him long-term.”
+                </p>
+              </details>
+            </figure>
           </div>
         </section>
 
         <section id="experience">
-          <h2>Experience</h2>
-          <details open>
-            <summary>Freelance developer, October 2024 to now</summary>
-            <ul>
-              <li>Sole developer for a marketing agency for a year</li>
-              <li>Custom caregiver appointment system in WordPress and PHP</li>
-              <li>Building and maintaining client websites</li>
-            </ul>
-          </details>
-          <details>
-            <summary>
-              Web developer and project manager, Project Zealous, July 2023 to
-              October 2024
-            </summary>
-            <ul>
-              <li>
-                Landing pages, WooCommerce templates and grouped checkouts by
-                brand
-              </li>
-              <li>
-                Site migrations, Cloudflare, SMTP, analytics, speed and security
-              </li>
-              <li>
-                Planning, task delegation and communication with UK clients
-              </li>
-            </ul>
-          </details>
-          <details>
-            <summary>
-              Marketing assistant, Hustle Partner, January to June 2023
-            </summary>
-            <ul>
-              <li>Landing pages, logos and campaign graphics</li>
-              <li>
-                CRM integrations, email campaigns, SEO reports and conversion
-                tests
-              </li>
-            </ul>
-          </details>
-          <details>
-            <summary>
-              Web developer, Virtuosomaster, March 2022 to January 2023
-            </summary>
-            <ul>
-              <li>
-                Landing pages, migrations, plugin changes and performance fixes
-              </li>
-              <li>Managed a team of developers</li>
-            </ul>
-          </details>
-          <details>
-            <summary>
-              BS Computer Engineering, Western Institute of Technology, 2015 to
-              2021
-            </summary>
-            <ul>
-              <li>Dean’s Lister and student government member</li>
-            </ul>
-          </details>
+          <h2>Experience and education</h2>
+          <ol className="timeline">
+            <li>
+              <details open>
+                <summary>
+                  <span className="when">Oct 2024 to now</span>
+                  <span>
+                    <b>Freelance developer</b>
+                    <small>Self-employed</small>
+                  </span>
+                </summary>
+                <ul>
+                  <li>Sole developer for a marketing agency for a year</li>
+                  <li>
+                    Custom caregiver appointment system in WordPress and PHP
+                  </li>
+                  <li>Building and maintaining client websites</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details>
+                <summary>
+                  <span className="when">Jul 2023 to Oct 2024</span>
+                  <span>
+                    <b>Web developer and project manager</b>
+                    <small>Project Zealous</small>
+                  </span>
+                </summary>
+                <ul>
+                  <li>
+                    Landing pages, WooCommerce templates and grouped checkouts
+                    by brand
+                  </li>
+                  <li>
+                    Site migrations, Cloudflare, SMTP, analytics, speed and
+                    security
+                  </li>
+                  <li>
+                    Planning, task delegation and communication with UK clients
+                  </li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details>
+                <summary>
+                  <span className="when">Jan to Jun 2023</span>
+                  <span>
+                    <b>Marketing assistant</b>
+                    <small>Hustle Partner</small>
+                  </span>
+                </summary>
+                <ul>
+                  <li>Landing pages, logos and campaign graphics</li>
+                  <li>
+                    CRM integrations, email campaigns, SEO reports and
+                    conversion tests
+                  </li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details>
+                <summary>
+                  <span className="when">Mar 2022 to Jan 2023</span>
+                  <span>
+                    <b>Web developer</b>
+                    <small>Virtuosomaster</small>
+                  </span>
+                </summary>
+                <ul>
+                  <li>
+                    Landing pages, migrations, plugin changes and performance
+                    fixes
+                  </li>
+                  <li>Managed a team of developers</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details>
+                <summary>
+                  <span className="when">2015 to 2021</span>
+                  <span>
+                    <b>BS Computer Engineering</b>
+                    <small>Western Institute of Technology</small>
+                  </span>
+                </summary>
+                <ul>
+                  <li>Dean’s Lister and student government member</li>
+                </ul>
+              </details>
+            </li>
+          </ol>
         </section>
 
         <section>

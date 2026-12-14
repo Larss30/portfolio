@@ -223,3 +223,35 @@ section h2,.wins>div,.site,blockquote{animation:rise linear both;animation-timel
 header.wrap{padding-block:5rem}
 footer.wrap{padding-block:4rem}
 @media(max-width:34rem){header.wrap{padding-block:3rem}}
+
+/* Reviews */
+.reviews{align-items:start}
+.review{background:var(--card);border-radius:.75rem;padding:1.75rem;border-top:5px solid var(--mango)}
+.review blockquote{background:none;padding:0;font:700 1.45rem/1.3 "Bricolage Grotesque",system-ui,sans-serif}
+.review figcaption{display:flex;align-items:center;gap:.85rem;margin-block:1.25rem .5rem;line-height:1.3}
+.review figcaption>span{display:grid;place-items:center;width:2.75rem;height:2.75rem;border-radius:50%;background:var(--blue);color:var(--on);font-weight:600}
+.review figcaption b{display:block}
+.review details{border:0;padding:.5rem 0 0}
+.review summary{color:var(--blue)}
+.review details p{margin-top:.75rem;color:var(--soft)}
+/* Experience timeline */
+ol.timeline{list-style:none;padding:0}
+.timeline>li{position:relative;padding-left:2rem}
+.timeline>li::before{content:"";position:absolute;left:.45rem;top:0;bottom:0;width:2px;background:var(--line)}
+.timeline>li::after{content:"";position:absolute;left:0;top:1.45rem;width:1rem;height:1rem;border-radius:50%;background:var(--bg);border:3px solid var(--blue)}
+.timeline>li:has([open])::after{background:var(--mango);border-color:var(--mango)}
+.timeline details{border:0;padding:0;margin-bottom:.5rem;border-radius:.6rem;transition:background-color .25s}
+.timeline details[open],.timeline details:hover{background:var(--card)}
+.timeline summary{display:grid;grid-template-columns:11rem 1fr auto;gap:1rem;align-items:center;padding:1rem 1.25rem;list-style:none}
+.timeline summary::-webkit-details-marker{display:none}
+.timeline summary::after{content:"+";font-size:1.6rem;line-height:1;color:var(--blue);transition:rotate .25s}
+.timeline [open] summary::after{rotate:45deg}
+.timeline .when,.timeline small{color:var(--soft);font-weight:400;font-size:.95rem}
+.timeline small{display:block}
+.timeline ul{padding:0 1.25rem 1.25rem 14.25rem}
+@media(max-width:40rem){.timeline summary{grid-template-columns:1fr auto;gap:.25rem 1rem}.timeline .when{grid-column:1/-1}.timeline ul{padding-left:2.4rem}}
+@media(prefers-reduced-motion:no-preference){
+:root{interpolate-size:allow-keywords}
+details::details-content{height:0;overflow:clip;transition:height .3s,content-visibility .3s allow-discrete}
+details[open]::details-content{height:auto}
+}
