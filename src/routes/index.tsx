@@ -21,13 +21,13 @@ export const Route = createFileRoute("/")({
 function Portfolio() {
   return (
     <>
-      <nav className="wrap">
-        <strong>Larence Arroz</strong>
+      <div className="bar"><nav className="wrap">
+        <a className="brand" href="#top"><img src="/logo.png" alt="" width={48} height={48} />Larence Arroz</a>
         <a href="#work">Work</a>
         <a href="#reviews">Reviews</a>
         <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
-      </nav>
+      </nav></div>
 
       <header className="wrap">
         <h1>WordPress sites and online stores, built and kept running.</h1>

@@ -186,3 +186,40 @@ h3 {
 ul {
   list-style: disc;
 }
+
+/* Header */
+html{scroll-padding-top:6rem}
+.bar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.wrap{align-items:center;gap:.5rem 1.75rem;padding-block:.85rem}
+nav .brand{display:flex;align-items:center;gap:.85rem;margin-right:auto;font:700 1.3rem "Bricolage Grotesque",system-ui,sans-serif}
+.brand img{border-radius:50%;box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--mango);transition:transform .25s}
+.brand:hover img{transform:rotate(-6deg) scale(1.06)}
+nav a:not(.brand){background:linear-gradient(var(--mango),var(--mango)) left bottom/0 3px no-repeat;padding-block:.2rem;transition:background-size .25s}
+nav a:not(.brand):hover,nav a:focus-visible{background-size:100% 3px}
+/* Buttons and cards */
+.btn{transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px -8px var(--blue)}
+.site{transition:translate .25s,box-shadow .25s,border-color .25s}
+.site:hover,.site:focus-visible{translate:0 -4px;border-color:var(--blue);box-shadow:0 16px 30px -18px rgb(10 30 50/.45)}
+.site img{transition:scale .5s}
+.site:hover img{scale:1.04}
+.site div{position:relative;z-index:1;background:var(--card)}
+summary{transition:color .2s}
+summary:hover{color:var(--blue)}
+/* Motion: one entrance on load, gentle reveal on scroll */
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+@media(prefers-reduced-motion:no-preference){
+header>*{animation:rise .6s ease-out both}
+header>p{animation-delay:.12s}
+header>.btn,header>a{animation-delay:.24s}
+details[open]>ul{animation:rise .3s ease-out}
+@supports (animation-timeline:view()){
+section h2,.wins>div,.site,blockquote{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:34rem){nav .brand{width:100%}}
+/* Restore vertical space that .wrap was overriding */
+header.wrap{padding-block:5rem}
+footer.wrap{padding-block:4rem}
+@media(max-width:34rem){header.wrap{padding-block:3rem}}
