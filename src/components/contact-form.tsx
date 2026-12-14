@@ -25,7 +25,7 @@ export function ContactForm() {
   }
 
   return (
-    <form className="contact" name="contact" method="post" onSubmit={send}>
+    <form className="contact" name="contact" method="post" onSubmit={send} netlify>
       <h2>Send me a message</h2>
       <input type="hidden" name="form-name" value="contact" />
       <p hidden>
