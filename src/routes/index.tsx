@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { ContactForm } from "../components/contact-form";
 import pageCss from "../portfolio.css?url";
 
 const title = "Larence Arroz | WordPress and WooCommerce developer";
@@ -35,16 +36,19 @@ function Portfolio() {
       </div>
 
       <header className="wrap">
-        <h1>WordPress sites and online stores, built and kept running.</h1>
-        <p>
-          I’m Larence, a web developer in Iloilo, Philippines. For over 4 years
-          I’ve built websites, WooCommerce stores and custom plugins for clients
-          in the UK, Canada, Australia and the Philippines.
-        </p>
-        <a className="btn" href="mailto:larencearroz@gmail.com">
-          Email me about your site
-        </a>
-        <a href="#work">See my work</a>
+        <div>
+          <h1>WordPress sites and online stores, built and kept running.</h1>
+          <p>
+            I’m Larence, a web developer in Iloilo, Philippines. For over 4
+            years I’ve built websites, WooCommerce stores and custom plugins for
+            clients in the UK, Canada, Australia and the Philippines.
+          </p>
+          <a className="btn" href="mailto:larencearroz@gmail.com">
+            Email me about your site
+          </a>
+          <a href="#work">See my work</a>
+        </div>
+        <ContactForm />
       </header>
 
       <main className="wrap">
@@ -365,25 +369,268 @@ function Portfolio() {
 
         <section>
           <h2>Tools I use</h2>
-          <dl>
-            <dt>Code</dt>
-            <dd>HTML, CSS, JavaScript, PHP, MySQL, React, Ionic, Git</dd>
-            <dt>Sites and stores</dt>
-            <dd>
-              WordPress, WooCommerce, Elementor, Squarespace, custom plugins and
-              themes
-            </dd>
-            <dt>SEO and tracking</dt>
-            <dd>
-              On-page and technical SEO, AIOSEO, Search Console, Google
-              Analytics, Microsoft Clarity
-            </dd>
-            <dt>Hosting and integrations</dt>
-            <dd>
-              cPanel, phpMyAdmin, Cloudflare, DNS, migrations, SMTP, Zapier,
-              Amelia
-            </dd>
-          </dl>
+          <div className="tools">
+            <div>
+              <h3>Code</h3>
+              <ul>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/html5.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  HTML
+                </li>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/css.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  CSS
+                </li>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/javascript.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  JavaScript
+                </li>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/php.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  PHP
+                </li>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/mysql.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  MySQL
+                </li>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/react.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  React
+                </li>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/ionic.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  Ionic
+                </li>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/git.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  Git
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3>Sites and stores</h3>
+              <ul>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/wordpress.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  WordPress
+                </li>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/woocommerce.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  WooCommerce
+                </li>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/elementor.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  Elementor
+                </li>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/squarespace.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  Squarespace
+                </li>
+                <li>
+                  <i>
+                    <b aria-hidden="true">C</b>
+                  </i>
+                  Custom plugins and themes
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3>SEO and tracking</h3>
+              <ul>
+                <li>
+                  <i>
+                    <b aria-hidden="true">O</b>
+                  </i>
+                  On-page and technical SEO
+                </li>
+                <li>
+                  <i>
+                    <b aria-hidden="true">A</b>
+                  </i>
+                  AIOSEO
+                </li>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/googlesearchconsole.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  Search Console
+                </li>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/googleanalytics.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  Google Analytics
+                </li>
+                <li>
+                  <i>
+                    <b aria-hidden="true">M</b>
+                  </i>
+                  Microsoft Clarity
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3>Hosting and integrations</h3>
+              <ul>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/cpanel.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  cPanel
+                </li>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/phpmyadmin.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  phpMyAdmin
+                </li>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/cloudflare.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  Cloudflare
+                </li>
+                <li>
+                  <i>
+                    <b aria-hidden="true">D</b>
+                  </i>
+                  DNS and migrations
+                </li>
+                <li>
+                  <i>
+                    <b aria-hidden="true">S</b>
+                  </i>
+                  SMTP
+                </li>
+                <li>
+                  <i>
+                    <img
+                      src="/logos/zapier.svg"
+                      alt=""
+                      width={22}
+                      height={22}
+                    />
+                  </i>
+                  Zapier
+                </li>
+                <li>
+                  <i>
+                    <b aria-hidden="true">A</b>
+                  </i>
+                  Amelia
+                </li>
+              </ul>
+            </div>
+          </div>
         </section>
       </main>
 
